@@ -71,7 +71,13 @@ def main():
         sys.exit(1)
 
     result = analyze_log(file_path)
-    out_path = os.path.join("..", "reports", "report.json")
+    
+    # Get the project root directory (parent of src)
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    project_root = os.path.dirname(script_dir)
+    out_path = os.path.join(project_root, "reports", "report.json")
+    
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as r:
         json.dump(result, r, indent=4)
     print("Risk Analysis Completed. Final Risk Rating:", result["final_risk_rating"])

@@ -1,0 +1,8 @@
+2025-04-10 06:22:41 INFO Daily job started
+2025-04-10 06:24:12 WARNING Failed login attempt from IP 10.1.1.5
+2025-04-10 06:26:01 INFO Service heartbeat ok
+2025-04-10 06:30:45 ERROR Unauthorized access detected
+2025-04-10 06:31:10 WARNING Disk usage high
+2025-04-10 06:32:22 CRITICAL Application crash at module AUTH
+2025-04-10 06:33:19 WARNING Failed login attempt from IP 10.1.1.5
+2025-04-10 06:34:25 ERROR Unresponsive service, restarting
