@@ -19,10 +19,40 @@ It demonstrates:
 - Security awareness
 
 ## How to Run
+
+### Step 1: Clone the Repository
+```bash
+git clone https://github.com/roysamarpita19/simple-log-risk-checker.git
 ```
-cd src
-python log_checker.py
+
+### Step 2: Navigate to Project Directory
+```bash
+cd simple-log-risk-checker
 ```
+
+### Step 3: Create Virtual Environment
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate Virtual Environment
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Mac/Linux:**
+```bash
+source venv/bin/activate
+```
+
+### Step 5: Run the Log Checker
+```bash
+python src/log_checker.py sample_logs/sample_log.txt
+```
+
+### Step 6: View the Report
+The report will be saved in `reports/report.json`
 
 ## Folder Structure
 See project structure in repository.
